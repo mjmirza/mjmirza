@@ -74,7 +74,7 @@ Certified n8n Expert Partner, licence 18628384, valid through February 2028. Cod
 - Automation work measured in seven-figure operational savings
 - Speaker at W-JAX Munich. Host of the Frankfurt and Munich n8n meetups, and of Clay Club Frankfurt.
 - Working with teams from solo founders to enterprises, across the DACH region and beyond
-- Master's at the University of Passau. CLIMB credential from Harvard Business School.
+- CLIMB credential from Harvard Business School.
 
 ## What I build
 
