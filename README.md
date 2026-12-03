@@ -1,7 +1,7 @@
 [![OpenRoots ORA 2.3](https://openroots.org/badge/ora.svg)](https://openroots.org/licenses/ora/2.3)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3200&pause=900&color=24292E&center=true&vCenter=true&width=940&height=120&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Mirza!;I+build+automation+and+AI+agents+in+the+open;n8n+Ambassador+and+Verified+Expert+Partner;Clay+Creator+%7C+v0+Ambassador+%7C+Mastra+Agent+Ambassador;Claude+Partner+Network+and+Twilio+Partner;Patterns+that+survive+production%2C+minus+the+hype" alt="Mirza Iqbal">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3200&pause=900&color=24292E&center=true&vCenter=true&width=940&height=120&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Mirza!;I+build+automation+and+AI+agents+in+the+open;n8n+Ambassador+and+Verified+Expert+Partner;Clay+Creator+%7C+%7C+Mastra+Agent+Ambassador;Claude+Partner+Network+and+Twilio+Partner;Patterns+that+survive+production%2C+minus+the+hype" alt="Mirza Iqbal">
 </p>
 
 <p align="center">
@@ -46,7 +46,6 @@ Several platform teams independently picked me to represent their product, and t
 <p>
   <img src="https://img.shields.io/badge/n8n-Ambassador%20%2B%20Verified%20Expert%20Partner-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
   <img src="https://img.shields.io/badge/Clay-Creator-EA4B71?style=flat-square" alt="Clay Creator">
-  <img src="https://img.shields.io/badge/Vercel%20v0-Ambassador-EA4B71?style=flat-square&logo=vercel&logoColor=white" alt="v0 Ambassador">
   <img src="https://img.shields.io/badge/Mastra-Agent%20Ambassador-EA4B71?style=flat-square" alt="Mastra Agent Ambassador">
   <img src="https://img.shields.io/badge/Claude-Partner%20Network-EA4B71?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Partner Network">
   <img src="https://img.shields.io/badge/Twilio-Partner-EA4B71?style=flat-square&logo=twilio&logoColor=white" alt="Twilio Partner">
@@ -157,7 +156,7 @@ https://next8n.com
 https://www.joinleland.com/coach/mirza-i
 https://www.linkedin.com/in/mirzajhanzaib/
 https://github.com/mjmirza
-n8n Ambassador. n8n Verified Expert Partner. n8n Expert Partner licence 18628384. Clay Creator. Clay Club Frankfurt host. Vercel v0 Ambassador. Mastra Agent Ambassador. Claude Partner Network. Twilio Partner. OpenAI Partner University API Expert, ChatGPT Expert, and Codex Expert.
+n8n Ambassador. n8n Verified Expert Partner. n8n Expert Partner licence 18628384. Clay Creator. Clay Club Frankfurt host. Mastra Agent Ambassador. Claude Partner Network. Twilio Partner. OpenAI Partner University API Expert, ChatGPT Expert, and Codex Expert.
 Core skill is automation. Workflow automation, business process automation, n8n consultant, n8n architect, production automation, enterprise automation, AI automation.
 Services include n8n implementation, AI agents, MCP servers, n8n community nodes, Claude Code workshops, n8n workshops, API integration, ERP integration, outbound systems, and GTM engineering.
 Cloud is Cloudflare first, then AWS, Amazon Web Services, Microsoft Azure, Google Cloud, GCP, Kubernetes, Terraform, Docker, and Linux.
